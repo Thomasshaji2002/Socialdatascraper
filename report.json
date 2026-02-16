@@ -1,0 +1,26 @@
+{
+    "url": "mock_site.html",
+    "timestamp": "2026-02-16T12:02:29.577744",
+    "risk_level": "CRITICAL",
+    "findings": {
+        "Keywords": [
+            "confidential",
+            "internal use only",
+            "password",
+            "credential"
+        ],
+        "PII": {
+            "Email": [
+                "admin@corp.internal"
+            ],
+            "Phone (US format)": [
+                "800-555-0199"
+            ]
+        },
+        "Entities": {
+            "ORG": [
+                "Wayne Enterprises Inc"
+            ]
+        }
+    }
+}
